@@ -1,0 +1,37 @@
+[
+  {
+    "type": "MODIFIED",
+    "path": "etc/crontab",
+    "severity": "HIGH",
+    "detail": "hash 1650765783b1 -> d74ad39000da, size 30 -> 66"
+  },
+  {
+    "type": "MODIFIED",
+    "path": "home/deploy/.ssh/authorized_keys",
+    "severity": "HIGH",
+    "detail": "hash b45adc9828cc -> 5e054781e200, size 41 -> 88"
+  },
+  {
+    "type": "ADDED",
+    "path": "tmp/.cache/update",
+    "severity": "HIGH",
+    "note": "new executable file"
+  },
+  {
+    "type": "PERMISSIONS",
+    "path": "var/www/app.js",
+    "severity": "HIGH",
+    "detail": "mode 0o644 -> 0o666"
+  },
+  {
+    "type": "DELETED",
+    "path": "opt/backup.sh",
+    "severity": "MEDIUM"
+  },
+  {
+    "type": "MODIFIED",
+    "path": "var/www/index.html",
+    "severity": "MEDIUM",
+    "detail": "hash c0d39a1de5bc -> 3176810f4a94, size 17 -> 35"
+  }
+]

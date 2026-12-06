@@ -1,0 +1,8 @@
+== FIM check: demo_server (8 files scanned, 6 changes)
+
+[HIGH  ] MODIFIED    etc/crontab                  hash 1650765783b1 -> d74ad39000da, size 30 -> 66
+[HIGH  ] MODIFIED    home/deploy/.ssh/authorized_keys hash b45adc9828cc -> 5e054781e200, size 41 -> 88
+[HIGH  ] ADDED       tmp/.cache/update            new executable file
+[HIGH  ] PERMISSIONS var/www/app.js               mode 0o644 -> 0o666
+[MEDIUM] DELETED     opt/backup.sh                
+[MEDIUM] MODIFIED    var/www/index.html           hash c0d39a1de5bc -> 3176810f4a94, size 17 -> 35

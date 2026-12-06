@@ -1,0 +1,42 @@
+{
+  "etc/crontab": {
+    "sha256": "1650765783b11c65fc3c3a210eb899aaea77f4ba09801a2827a93e3e4e18021a",
+    "size": 30,
+    "mode": "0o644"
+  },
+  "etc/hosts": {
+    "sha256": "081ef9d5367595d16e30b4b4549d9f43537320508b4ce0788963e10e4f808857",
+    "size": 20,
+    "mode": "0o644"
+  },
+  "etc/passwd": {
+    "sha256": "de33e791ad4a59fffbbf0febb5102d7da28eb9fefe8ec536e72c12c3b6819d03",
+    "size": 75,
+    "mode": "0o644"
+  },
+  "etc/ssh/sshd_config": {
+    "sha256": "d65ec1c8aa7f5404d2a4bc57cdbe42fe7c580f8dd4fe38979a1719fa28dde3c0",
+    "size": 45,
+    "mode": "0o644"
+  },
+  "var/www/app.js": {
+    "sha256": "23f4382db03786db366309b3205ecac1abc7c3f675ac4eaf3ddc81278080703a",
+    "size": 20,
+    "mode": "0o644"
+  },
+  "var/www/index.html": {
+    "sha256": "c0d39a1de5bc01838c74268fc0fd9b9673fc99c98c7e86e57311341ebf6e9843",
+    "size": 17,
+    "mode": "0o644"
+  },
+  "home/deploy/.ssh/authorized_keys": {
+    "sha256": "b45adc9828cc92eb431e3464c57b6b8439218fa163a336f50d9d4d2c51d0e1fe",
+    "size": 41,
+    "mode": "0o644"
+  },
+  "opt/backup.sh": {
+    "sha256": "b7cd0089f2c2dd2d73e3dfb213bbf28234a6e0454e5b2fc2dfb62867e5f6ba06",
+    "size": 44,
+    "mode": "0o755"
+  }
+}
